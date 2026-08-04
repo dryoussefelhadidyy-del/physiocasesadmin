@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physio Motion — لوحة الإدارة</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="login-shell" style="grid-template-columns:1fr;">
+  <div class="login-panel">
+    <div class="login-card">
+      <div class="card-head">
+        <h1>لوحة الإدارة</h1>
+        <p>Physio Motion — وصول للأدمن بس.</p>
+      </div>
+
+      <div class="form-error" id="formError">بيانات الدخول غلط.</div>
+
+      <form id="adminForm">
+        <div class="field">
+          <label for="email">البريد الإلكتروني</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="field">
+          <label for="password">كلمة المرور</label>
+          <input type="password" id="password" required>
+        </div>
+        <button type="submit" class="btn-primary btn-block" id="submitBtn">دخول</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="js/admin-auth.js"></script>
+</body>
+</html>

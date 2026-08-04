@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physio Motion — إدارة الحالات</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  .admin-nav { display:flex; gap:10px; margin-bottom:24px; }
+  .admin-nav a { padding:8px 16px; border-radius:8px; font-size:13.5px; font-weight:600; color:var(--maroon-700); }
+  .admin-nav a.active { background:var(--maroon); color:var(--cream); }
+  .case-row { background:#fff; border:1px solid var(--sage-100); border-radius:12px; padding:14px 18px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; }
+  .case-row .info .id { font-family:var(--font-mono); font-size:12px; color:var(--sage); }
+  .case-row .info .diag { font-family:var(--font-en); font-weight:600; font-size:14.5px; }
+  .today-banner { background:var(--maroon); color:var(--cream); border-radius:14px; padding:20px; margin-bottom:26px; }
+  .today-banner .id { font-family:var(--font-mono); color:var(--orange); font-size:20px; font-weight:600; }
+</style>
+</head>
+<body>
+
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand"><span class="pulse-dot"></span> Physio Motion — Admin</div>
+    <div class="user-chip">
+      <span id="adminEmail">—</span>
+      <button id="logoutBtn" class="btn-secondary" style="font-size:12px; padding:5px 12px; margin-right:8px;">خروج</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="admin-nav">
+      <a href="cases.html" class="active">بنك الحالات</a>
+      <a href="users.html">المستخدمين والنتايج</a>
+    </div>
+
+    <div class="today-banner" id="todayBanner">جاري التحميل...</div>
+
+    <div class="page-header">
+      <h1>اختار حالة اليوم</h1>
+      <p>دوس "اجعلها حالة اليوم" بجانب أي حالة عشان تظهر لكل المستخدمين النهاردة.</p>
+    </div>
+
+    <div id="casesList">جاري التحميل...</div>
+  </main>
+</div>
+
+<script type="module" src="js/admin-cases.js"></script>
+</body>
+</html>

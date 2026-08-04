@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Physio Motion — المستخدمين والنتايج</title>
+<link rel="stylesheet" href="../css/style.css">
+<style>
+  .admin-nav { display:flex; gap:10px; margin-bottom:24px; }
+  .admin-nav a { padding:8px 16px; border-radius:8px; font-size:13.5px; font-weight:600; color:var(--maroon-700); }
+  .admin-nav a.active { background:var(--maroon); color:var(--cream); }
+  table { width:100%; border-collapse:collapse; background:#fff; border-radius:14px; overflow:hidden; border:1px solid var(--sage-100); }
+  th, td { padding:12px 16px; text-align:right; font-size:13.5px; border-bottom:1px solid var(--sage-100); }
+  th { background:var(--cream-soft); font-weight:700; color:var(--maroon-900); }
+  td.num { font-family:var(--font-mono); }
+</style>
+</head>
+<body>
+
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand"><span class="pulse-dot"></span> Physio Motion — Admin</div>
+    <div class="user-chip">
+      <span id="adminEmail">—</span>
+      <button id="logoutBtn" class="btn-secondary" style="font-size:12px; padding:5px 12px; margin-right:8px;">خروج</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="admin-nav">
+      <a href="cases.html">بنك الحالات</a>
+      <a href="users.html" class="active">المستخدمين والنتايج</a>
+    </div>
+
+    <div class="page-header">
+      <h1>المستخدمين</h1>
+      <p>كل الحسابات المسجلة، بيانات التقدم الإجمالية بتاعتهم.</p>
+    </div>
+
+    <div id="usersTable">جاري التحميل...</div>
+
+    <div class="page-header" style="margin-top:40px;">
+      <h1>نتايج حالة اليوم</h1>
+      <p id="todayLabel"></p>
+    </div>
+    <div id="scoresTable">جاري التحميل...</div>
+  </main>
+</div>
+
+<script type="module" src="js/admin-users.js"></script>
+</body>
+</html>
